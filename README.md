@@ -8,13 +8,13 @@ Proyek ini bertujuan untuk mengklasifikasikan kelas spektral bintang berdasarkan
 
 Model yang digunakan adalah **Random Forest Classifier**, dengan tahapan lengkap mulai dari eksplorasi data hingga evaluasi model.
 
-## 📂 Struktur File
+## Struktur File
 - `star_classification.ipynb` → Notebook utama
 - `star_dataset.csv` → Dataset bintang (tidak disertakan jika di-ignore)
 
 ---
 
-## ⚙️ Tahapan Proyek
+## Tahapan Proyek
 
 ### 1. Data Loading
 Memuat dataset bintang dari file CSV.
@@ -46,23 +46,15 @@ Evaluasi dilakukan menggunakan:
 
 ---
 
-## 📊 Model yang Digunakan
+## Model yang Digunakan
 - Random Forest Classifier (Scikit-learn)
 
 ---
 
-## 🛠️ Tools & Library
+## Tools & Library
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
 - Scikit-learn
-
----
-
-## 🚀 Cara Menjalankan
-
-1. Clone repository:
-   ```bash
-   git clone https://github.com/username/nama-repo.git
