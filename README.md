@@ -3,7 +3,7 @@
 Implementasi machine learning untuk mengklasifikasikan kelas spektral bintang
 berdasarkan fitur fisik seperti temperatur, luminositas, radius, dan jarak.
 
-**Live Demo:** (link streamlit nanti)
+**Live Demo:** https://demo-starclassification.streamlit.app/ 
 
 ## Deskripsi
 Proyek ini bertujuan untuk mengklasifikasikan kelas spektral bintang berdasarkan
