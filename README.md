@@ -1,16 +1,25 @@
-# Star-Classification-
-Merupakan implementasi machine learning untuk mengklasifikasikan kelas spektral bintang berdasarkan fitur fisik seperti temperatur dan luminositas.
-
 # Star Classification - Machine Learning
 
-## Deskripsi
-Proyek ini bertujuan untuk mengklasifikasikan kelas spektral bintang berdasarkan karakteristik fisik seperti temperatur dan luminositas menggunakan metode machine learning.
+Implementasi machine learning untuk mengklasifikasikan kelas spektral bintang
+berdasarkan fitur fisik seperti temperatur, luminositas, radius, dan jarak.
 
-Model yang digunakan adalah **Random Forest Classifier**, dengan tahapan lengkap mulai dari eksplorasi data hingga evaluasi model.
+**Live Demo:** (link Streamlit nnti)
+
+## Deskripsi
+Proyek ini bertujuan untuk mengklasifikasikan kelas spektral bintang berdasarkan
+karakteristik fisik seperti temperatur dan luminositas menggunakan metode machine
+learning.
+
+Model yang digunakan adalah **Random Forest Classifier**, dengan tahapan lengkap
+mulai dari eksplorasi data, training, evaluasi, hingga aplikasi web interaktif
+untuk mencoba prediksi secara langsung.
 
 ## Struktur File
-- `star_classification.ipynb` → Notebook utama
-- `star_dataset.csv` → Dataset bintang (tidak disertakan jika di-ignore)
+- `app.py` → Aplikasi web (Streamlit) untuk mencoba prediksi secara interaktif
+- `star_classification.ipynb` → Notebook utama (EDA, training, evaluasi)
+- `star_dataset.csv` → Dataset bintang
+- `model.pkl`, `scaler.pkl`, `label_encoder.pkl` → Model yang sudah dilatih, dipakai langsung oleh `app.py`
+- `requirements.txt` → Daftar dependency
 
 ---
 
@@ -43,6 +52,39 @@ Menggunakan:
 Evaluasi dilakukan menggunakan:
 - Accuracy
 - Classification Report (Precision, Recall, F1-score)
+
+### 7. Deployment
+Model diekspor ke `model.pkl` dan disajikan lewat aplikasi web **Streamlit**
+(`app.py`), dengan input jarak, luminositas, radius, dan temperatur bintang,
+lalu menghasilkan prediksi kelas spektral beserta probabilitasnya.
+
+---
+
+## Hasil & Catatan Evaluasi
+Model mencapai akurasi 100% baik pada cross-validation maupun test set.
+
+Ini bukan diklaim sebagai model "sempurna" tanpa catatan — kelas spektral bintang
+secara astronomis memang sangat berkorelasi langsung dengan temperatur (urutan
+O-B-A-F-G-K-M dari panas ke dingin), sehingga kelasnya relatif mudah dipisahkan
+oleh model. Ditemukan juga indikasi dataset ini bersifat sintetis (nilai luminositas
+minimum negatif, yang secara fisika tidak mungkin terjadi pada data observasi asli).
+Langkah lanjutan yang masuk akal adalah menguji model ini pada dataset observasi
+astronomi nyata (misal SDSS) untuk mengukur performa yang lebih realistis.
+
+---
+
+## Cara Menjalankan
+
+### Jalankan aplikasi web secara lokal
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+
+### Jalankan notebook
+```bash
+jupyter notebook star_classification.ipynb
+```
 
 ---
 
