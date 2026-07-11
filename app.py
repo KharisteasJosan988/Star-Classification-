@@ -5,7 +5,7 @@ from sklearn.preprocessing import LabelEncoder, StandardScaler
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import accuracy_score
 
-st.set_page_config(page_title="Star Classification", page_icon="⭐", layout="centered")
+st.set_page_config(page_title="Star Classification", layout="centered")
 
 
 @st.cache_resource
@@ -38,7 +38,7 @@ def load_artifacts():
 
 model, scaler, le, test_accuracy = load_artifacts()
 
-st.title("⭐ Star Spectral Classification")
+st.title("Star Spectral Classification")
 st.markdown(
     "Klasifikasi kelas spektral bintang berdasarkan karakteristik fisiknya, "
     "menggunakan **Random Forest Classifier** yang dilatih pada data bintang "
@@ -79,7 +79,7 @@ c1, c2 = st.columns(2)
 c1.metric("Akurasi pada data uji", f"{test_accuracy*100:.0f}%")
 c2.metric("Model", "Random Forest (100 trees)")
 st.caption(
-    "⚠️ Catatan jujur: akurasi 100% pada dataset ini kemungkinan besar karena "
+    "Catatan jujur: akurasi 100% pada dataset ini kemungkinan besar karena "
     "kelas spektral sangat berkorelasi langsung dengan temperatur (yang memang "
     "menjadi dasar klasifikasi bintang secara astronomis), sehingga kelasnya sangat "
     "mudah dipisahkan oleh model. Ini bukan indikasi model 'sempurna' untuk data dunia nyata."
