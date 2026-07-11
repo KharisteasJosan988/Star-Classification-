@@ -3,7 +3,7 @@
 Implementasi machine learning untuk mengklasifikasikan kelas spektral bintang
 berdasarkan fitur fisik seperti temperatur, luminositas, radius, dan jarak.
 
-**Live Demo:** (link Streamlit nnti)
+**Live Demo:** (link streamlit nanti)
 
 ## Deskripsi
 Proyek ini bertujuan untuk mengklasifikasikan kelas spektral bintang berdasarkan
@@ -15,10 +15,9 @@ mulai dari eksplorasi data, training, evaluasi, hingga aplikasi web interaktif
 untuk mencoba prediksi secara langsung.
 
 ## Struktur File
-- `app.py` → Aplikasi web (Streamlit) untuk mencoba prediksi secara interaktif
+- `app.py` → Aplikasi web (Streamlit) untuk mencoba prediksi secara interaktif — model dilatih otomatis saat aplikasi dijalankan (di-cache, hanya sekali per sesi)
 - `star_classification.ipynb` → Notebook utama (EDA, training, evaluasi)
 - `star_dataset.csv` → Dataset bintang
-- `model.pkl`, `scaler.pkl`, `label_encoder.pkl` → Model yang sudah dilatih, dipakai langsung oleh `app.py`
 - `requirements.txt` → Daftar dependency
 
 ---
@@ -54,9 +53,10 @@ Evaluasi dilakukan menggunakan:
 - Classification Report (Precision, Recall, F1-score)
 
 ### 7. Deployment
-Model diekspor ke `model.pkl` dan disajikan lewat aplikasi web **Streamlit**
-(`app.py`), dengan input jarak, luminositas, radius, dan temperatur bintang,
-lalu menghasilkan prediksi kelas spektral beserta probabilitasnya.
+Aplikasi web **Streamlit** (`app.py`) melatih model secara otomatis saat pertama
+kali dijalankan (langsung dari `star_dataset.csv`). Input jarak,
+luminositas, radius, dan temperatur bintang menghasilkan prediksi kelas
+spektral beserta probabilitasnya.
 
 ---
 
@@ -100,3 +100,5 @@ jupyter notebook star_classification.ipynb
 - Matplotlib
 - Seaborn
 - Scikit-learn
+- Streamlit
+- Joblib
